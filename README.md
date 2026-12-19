@@ -1,6 +1,6 @@
 # Mukafaah app downloads
 
-Test builds for Android phones (17 Nov 2026).
+Test builds for Android phones: version 2.0.1 (119), 19 Dec 2026.
 
 | App | Download |
 |---|---|
